@@ -12,15 +12,12 @@ class CommutePage extends StatelessWidget {
 
     return Scaffold(
       body: SlidingUpPanel(
-        // Slidng Up Panel
         maxHeight: panelMaxHeight,
         minHeight: 140,
         panelSnapping: false,
         panelBuilder: (controller) => SlidingUpPanelWidget(
           controller: controller,
         ),
-
-        // Map Tile Implementation
         body: MapTileWidget(),
       )
     );
@@ -58,7 +55,8 @@ class MapTileWidget extends StatelessWidget {
 class SlidingUpPanelWidget extends StatelessWidget {
   final ScrollController controller;
   const SlidingUpPanelWidget({
-    super.key, required this.controller
+    super.key, 
+    required this.controller
   });
 
   @override

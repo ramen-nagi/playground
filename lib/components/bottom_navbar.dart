@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 
 class BottomNavbar extends StatelessWidget {
   final int selectedIndex;
-  ValueChanged<int> onClicked;
-  BottomNavbar({super.key, required this.selectedIndex, required this.onClicked});
+  final ValueChanged<int> onClicked;
+  const BottomNavbar({super.key, required this.selectedIndex, required this.onClicked});
 
   @override
   Widget build(BuildContext context) {
